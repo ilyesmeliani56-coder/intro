@@ -2,9 +2,9 @@
 **Introduction aux scripts Bash et à l’analyse des données environnementales avec Python**
 
 * **Module :** Logiciels libres et Open Source | Master 1 Environnement
-* **Nom et prénom :** YAHYA MELIANI
-* **Groupe :** ....................
-* **Date :** ....................
+* **Nom et prénom :** YAHYA MELIANI/NEGRACH ZINEB HADJER
+* **Groupe : 01
+* **Date : 02/12/2026
 
 ---
 
